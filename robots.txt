@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ieltsmind.vn/sitemap.xml
